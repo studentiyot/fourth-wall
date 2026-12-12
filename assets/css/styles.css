@@ -1,0 +1,630 @@
+/* CIS-1310-NET01 • FINAL-PT-2 | styles.css v.05x | Leslie Berrie (berriel@dupage.edu) | CC0-1.0 */
+
+/* 1. Reset and Base Styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Brand Tokens (Colors & Font Stacks) */
+:root {
+  --archival-paper: #f8f6f1;
+  --folio-cream: #efece4;
+  --stage-ink: #1d1e20;
+  --graphite: #52555a;
+  --curtain-oxblood: #722634;
+  --archival-slate: #2f455c;
+  --linen-rule: #d8d3c8;
+  --trim-gold: #d4af37;
+
+  --font-display: "Zilla Slab", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", Consolas, monospace;
+}
+
+/* 3. Self-Hosted Fonts */
+/* zilla-slab-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/zilla-slab-v12-latin-600.woff2") format("woff2");
+}
+
+/* zilla-slab-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/zilla-slab-v12-latin-700.woff2") format("woff2");
+}
+
+/* plus-jakarta-sans-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/plus-jakarta-sans-v12-latin-regular.woff2") format("woff2");
+}
+
+/* plus-jakarta-sans-italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Plus Jakarta Sans";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../fonts/plus-jakarta-sans-v12-latin-italic.woff2") format("woff2");
+}
+
+/* plus-jakarta-sans-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/plus-jakarta-sans-v12-latin-600.woff2") format("woff2");
+}
+
+/* ibm-plex-mono-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-v23-latin-regular.woff2") format("woff2");
+}
+
+/* 4. Document & Page Shell */
+body {
+  background-color: color-mix(in srgb, var(--archival-slate) 90%, transparent);
+  /* background-color: var(--archival-slate); */
+
+  color: var(--stage-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.page-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: var(--archival-paper);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--curtain-oxblood);
+  color: var(--archival-paper);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* 5. Typography */
+h1,
+h2 {
+  font-family: var(--font-display);
+  color: var(--stage-ink);
+}
+
+h1 {
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: var(--stage-ink);
+}
+
+a {
+  color: var(--curtain-oxblood);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--archival-slate);
+}
+
+.archival-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: color-mix(in srgb, var(--graphite) 8%, transparent);
+  color: var(--graphite);
+  display: inline-block;
+  padding: 1px 4px 0;
+  margin-bottom: 0.5rem;
+  margin-right: 18px;
+}
+
+strong {
+  font-weight: 600;
+}
+
+/* 6. Header & Navigation */
+.site-header {
+  /* min-height: 100px; */
+  min-height: 50px;
+  /* padding: 1.25rem 2rem; */
+  padding: 0.5rem 2rem;
+  border-bottom: 1px solid var(--trim-gold);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.wordmark-link {
+  display: inline-block;
+}
+
+.wordmark-svg {
+  display: block;
+  /* height: 56px; */
+  height: 36px;
+  width: auto;
+}
+
+.brand-logo {
+  /* width: 64px; */
+  /* height: 64px; */
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  display: block;
+}
+
+.site-nav {
+  min-height: 60px;
+  padding: 0 2rem;
+  border-bottom: 1px solid var(--trim-gold);
+  /* border-bottom: 1px solid var(--linen-rule); */
+  background-color: var(--folio-cream);
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--stage-ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+  /* font-size: 1.25rem; */
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible {
+  color: var(--curtain-oxblood);
+  border-bottom-color: var(--curtain-oxblood);
+}
+
+.nav-list a[aria-current="page"] {
+  color: var(--curtain-oxblood);
+  border-bottom-color: var(--curtain-oxblood);
+}
+
+/* 7. Overlay Hero */
+.site-main-flush {
+  flex: 1;
+}
+
+.hero-overlay {
+  min-height: 680px;
+  padding: 3.5rem 2.5rem;
+  display: flex;
+  align-items: center;
+  background-color: var(--stage-ink);
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre-2.avif");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--linen-rule);
+}
+
+.hero-overlay-content {
+  max-width: 640px;
+}
+
+.hero-overlay h1,
+.hero-overlay p {
+  color: var(--archival-paper);
+}
+
+.hero-overlay p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.archival-label-light {
+  color: var(--folio-cream);
+  /* background-color: color-mix(in srgb, var(--archival-slate) 35%, transparent); */
+  background-color: color-mix(in srgb, var(--archival-paper) 12%, transparent);
+  /* background-color: color-mix(in srgb, var(--folio-cream) 15%, transparent); */
+  /* background-color: rgba(248, 246, 241, 0.15); */
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+}
+
+.content-band {
+  padding: 2.5rem 2rem;
+}
+
+/* 8. Main Layout Grids */
+.site-main {
+  flex: 1;
+  padding: 2.5rem 4rem;
+}
+
+/* Two-column asymmetric grid (750px / 62.5% + 30px gutter + 420px / 35%) */
+.two-column {
+  display: grid;
+  grid-template-columns: 62.5% 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* Single-column centered layout (About & Useful Links) */
+.single-column {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 9. Content Cards, Lists & Visuals */
+.content-card {
+  background-color: var(--folio-cream);
+  border: 1px solid var(--linen-rule);
+  /* padding: 1.5rem; */
+  margin-bottom: 3.5rem;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.card__details {
+  /* Add space around the details */
+  /* padding: 16px 8px 8px 8px; */
+  padding: 1.5rem;
+}
+
+.center,
+.center li {
+  text-align: center;
+  list-style: none;
+  margin: 20px 0;
+}
+
+.content__list {
+  margin: 0.75rem 0 1rem 1.25rem;
+}
+
+.content__list li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-visual {
+  margin-bottom: 1.5rem;
+  /* margin-top: 300px; */
+}
+
+.sidebar-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--linen-rule);
+  object-fit: fill;
+}
+
+.sidebar-visual figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--graphite);
+  margin-top: 0.5rem;
+}
+
+.testimonial-block {
+  background-color: var(--folio-cream);
+  border-left: 4px solid var(--curtain-oxblood);
+  padding: 1.25rem 1.5rem;
+}
+
+.testimonial-block blockquote {
+  font-style: italic;
+  margin-bottom: 0.75rem;
+}
+
+.testimonial-block cite {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--graphite);
+}
+
+.content-card > img {
+  width: 100%;
+  border-radius: 8px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.sidebar-visual > img {
+  border-radius: 8px;
+}
+
+img.lobby-img {
+  /* background-position: bottom; */
+  height: 340px;
+  /* object-position: top;  */
+  object-position: 50% 3%;
+}
+
+img.archive-img {
+  /* background-position: bottom; */
+  height: 340px;
+  /* object-position: top;  */
+  object-position: 50% 60%;
+}
+
+/* 10. Buttons & Calls to Action */
+.cta-button {
+  display: inline-block;
+  background-color: var(--curtain-oxblood);
+  color: var(--archival-paper);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  /* border: 2px solid var(--curtain-oxblood); */
+  border: 2px solid var(--trim-gold);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+  background-color: var(--archival-slate);
+  /* border-color: var(--archival-slate); */
+  border-color: transparent;
+  color: var(--archival-paper);
+}
+
+.cta-button-secondary {
+  background-color: transparent;
+  color: var(--stage-ink);
+  border-color: var(--graphite);
+}
+
+.cta-button-secondary:hover,
+.cta-button-secondary:focus-visible {
+  background-color: var(--folio-cream);
+  color: var(--stage-ink);
+  border-color: var(--stage-ink);
+}
+
+/* 10b. Contact Form */
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+  color: var(--stage-ink);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--stage-ink);
+  background-color: var(--archival-paper);
+  border: 1px solid var(--linen-rule);
+}
+
+.form-group input:focus-visible,
+.form-group select:focus-visible,
+.form-group textarea:focus-visible {
+  outline: 2px solid var(--archival-slate);
+  outline-offset: 1px;
+}
+
+.services-section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.section-title {
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 3.5rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3.5rem 2.5rem;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 0.75rem;
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1.25rem;
+  display: block;
+  object-fit: contain;
+}
+
+.service-title {
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.75rem;
+}
+
+.service-description {
+  font-size: 0.95rem;
+  color: #6b7280;
+  max-width: 28ch;
+  margin-bottom: 1.25rem;
+}
+
+.read-more {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--curtain-oxblood);
+  text-decoration: none;
+  margin-top: auto;
+  transition: color 0.15s ease;
+}
+
+.read-more:hover,
+.read-more:focus-visible {
+  color: var(--trim-gold);
+  text-decoration: underline;
+}
+
+/* 12. Footer */
+.site-footer {
+  min-height: 80px;
+  padding: 1.25rem 2rem;
+  border-top: 1px solid var(--trim-gold);
+  background-color: var(--folio-cream);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--graphite);
+}
+
+.site-footer p {
+  margin-bottom: 0;
+  color: var(--graphite);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+  }
+}
+
+/* 13. Responsive Breakpoint (Mobile <= 768px) */
+@media (max-width: 768px) {
+  .wordmark-svg {
+    height: 36px;
+  }
+
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .site-header {
+    padding: 1rem 1.25rem;
+  }
+
+  .hero-overlay {
+    min-height: 360px;
+    padding: 2.25rem 1.25rem;
+  }
+
+  .content-band {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .site-nav {
+    padding: 0.75rem 1.25rem;
+  }
+
+  .nav-list {
+    gap: 0.75rem 1.25rem;
+  }
+
+  .site-main {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  /* .sidebar-visual {
+  margin-top: 0;
+} */
+}
