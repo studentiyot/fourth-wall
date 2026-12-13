@@ -259,7 +259,7 @@ strong {
   display: flex;
   align-items: center;
   background-color: var(--stage-ink);
-  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre-2.avif");
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_red-curtain.avif");
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--linen-rule);
@@ -271,7 +271,7 @@ strong {
   display: flex;
   align-items: center;
   background-color: var(--stage-ink);
-  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/joaquina-kalukango-photo.jpg");
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/joaquina-kalukango.avif");
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--linen-rule);
@@ -283,7 +283,7 @@ strong {
   display: flex;
   align-items: center;
   background-color: var(--stage-ink);
-  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre.avif");
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre-illustration.avif");
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--linen-rule);
@@ -672,7 +672,7 @@ img.archive-img {
   }
 
   .links-overlay {
-    background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/Michael-Bennett.jpeg");
+    background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/michael-bennett.avif");
   }
 
   /* 13. Responsive Breakpoint (Mobile <= 600) */
