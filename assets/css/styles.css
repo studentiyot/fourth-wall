@@ -86,8 +86,6 @@
 /* 4. Document & Page Shell */
 body {
   background-color: color-mix(in srgb, var(--archival-slate) 90%, transparent);
-  /* background-color: var(--archival-slate); */
-
   color: var(--stage-ink);
   font-family: var(--font-body);
   font-size: 16px;
@@ -188,9 +186,7 @@ strong {
 
 /* 6. Header & Navigation */
 .site-header {
-  /* min-height: 100px; */
   min-height: 50px;
-  /* padding: 1.25rem 2rem; */
   padding: 0.5rem 2rem;
   border-bottom: 1px solid var(--trim-gold);
   display: flex;
@@ -205,14 +201,11 @@ strong {
 
 .wordmark-svg {
   display: block;
-  /* height: 56px; */
   height: 36px;
   width: auto;
 }
 
 .brand-logo {
-  /* width: 64px; */
-  /* height: 64px; */
   width: 36px;
   height: 36px;
   object-fit: contain;
@@ -223,7 +216,6 @@ strong {
   min-height: 60px;
   padding: 0 2rem;
   border-bottom: 1px solid var(--trim-gold);
-  /* border-bottom: 1px solid var(--linen-rule); */
   background-color: var(--folio-cream);
   display: flex;
   align-items: center;
@@ -241,7 +233,6 @@ strong {
   color: var(--stage-ink);
   font-weight: 600;
   font-size: 0.95rem;
-  /* font-size: 1.25rem; */
   padding: 0.35rem 0;
   border-bottom: 2px solid transparent;
 }
@@ -292,7 +283,6 @@ strong {
   display: flex;
   align-items: center;
   background-color: var(--stage-ink);
-  /* background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre.avif"); */
   background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre.avif");
   background-size: cover;
   background-position: center;
@@ -323,10 +313,7 @@ strong {
 
 .archival-label-light {
   color: var(--folio-cream);
-  /* background-color: color-mix(in srgb, var(--archival-slate) 35%, transparent); */
   background-color: color-mix(in srgb, var(--archival-paper) 12%, transparent);
-  /* background-color: color-mix(in srgb, var(--folio-cream) 15%, transparent); */
-  /* background-color: rgba(248, 246, 241, 0.15); */
   display: inline-block;
   padding: 0.2rem 0.5rem;
 }
@@ -355,31 +342,16 @@ strong {
   margin: 0 auto;
 }
 
-/* .links-overlay {
-  min-height: 680px;
-  padding: 3.5rem 2.5rem;
-  display: flex;
-  align-items: center;
-  background-color: var(--stage-ink);
-  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre-2.avif");
-  background-size: cover;
-  background-position: center;
-  border-bottom: 1px solid var(--linen-rule);
-} */
-
 /* 9. Content Cards, Lists & Visuals */
 .content-card {
   background-color: var(--folio-cream);
   border: 1px solid var(--linen-rule);
-  /* padding: 1.5rem; */
   margin-bottom: 3.5rem;
   padding: 8px;
   border-radius: 8px;
 }
 
 .card__details {
-  /* Add space around the details */
-  /* padding: 16px 8px 8px 8px; */
   padding: 1.5rem;
 }
 
@@ -400,7 +372,6 @@ strong {
 
 .sidebar-visual {
   margin-bottom: 1.5rem;
-  /* margin-top: 300px; */
 }
 
 .sidebar-visual img {
@@ -448,16 +419,12 @@ strong {
 }
 
 img.lobby-img {
-  /* background-position: bottom; */
   height: 340px;
-  /* object-position: top;  */
   object-position: 50% 3%;
 }
 
 img.archive-img {
-  /* background-position: bottom; */
   height: 340px;
-  /* object-position: top;  */
   object-position: 50% 60%;
 }
 
@@ -469,7 +436,6 @@ img.archive-img {
   text-decoration: none;
   font-weight: 600;
   padding: 0.75rem 1.5rem;
-  /* border: 2px solid var(--curtain-oxblood); */
   border: 2px solid var(--trim-gold);
   cursor: pointer;
   font-family: var(--font-body);
@@ -479,7 +445,6 @@ img.archive-img {
 .cta-button:hover,
 .cta-button:focus-visible {
   background-color: var(--archival-slate);
-  /* border-color: var(--archival-slate); */
   border-color: transparent;
   color: var(--archival-paper);
 }
@@ -615,11 +580,6 @@ img.archive-img {
   cursor: pointer;
 }
 
-/* .choice-option input {
-  margin-top: 0.25rem;
-  flex-shrink: 0;
-} */
-
 .choice-option input {
   margin-top: 0.25rem;
   flex-shrink: 0;
@@ -659,18 +619,10 @@ img.archive-img {
   color: var(--graphite);
 }
 
-/* Tablet */
+/* 13. Responsive Breakpoint (Tablet <= 900) */
 @media (max-width: 900px) {
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-  .services-grid {
-    grid-template-columns: 1fr;
-    gap: 2.75rem;
   }
 }
 
@@ -720,13 +672,14 @@ img.archive-img {
   }
 
   .links-overlay {
-    /* background-image: linear-gradient(rgba(20, 16, 14, 0.82), rgba(20, 16, 14, 0.92)), url("../images/joaquina-kalukango-photo.jpg");
-    background-position: right top; */
     background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/Michael-Bennett.jpeg");
-    /* background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/joaquina-kalukango-photo.jpg"); */
   }
 
-  /* .sidebar-visual {
-  margin-top: 0;
-} */
+  /* 13. Responsive Breakpoint (Mobile <= 600) */
+  @media (max-width: 600px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+      gap: 2.75rem;
+    }
+  }
 }
