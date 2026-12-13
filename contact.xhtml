@@ -39,10 +39,10 @@
       <main id="main-content" class="site-main two-column">
         <section class="primary-column">
           <span class="archival-label">Project Inquiries</span>
-          <h1>Start a Project</h1>
+          <h1>Order a Research Package</h1>
           <p>Tell us about your upcoming production, rehearsal timeline, or archiving needs. We respond to all inquiries within two business days.</p>
 
-          <form class="contact-form content-card card__details" action="#" method="post">
+          <form class="contact-form content-card card__details" action="https://formspree.io/f/xjyryqjj" method="post">
             <div class="form-group">
               <label for="contact-name">Full Name</label>
               <input id="contact-name" name="name" type="text" required="required" autocomplete="name" />
@@ -58,7 +58,7 @@
               <input id="contact-company" name="company" type="text" autocomplete="organization" />
             </div>
 
-            <div class="form-group">
+            <!-- <div class="form-group">
               <label for="contact-service">Service Needed</label>
               <select id="contact-service" name="service">
                 <option value="script-research">Script Research &amp; Historical Context</option>
@@ -66,14 +66,99 @@
                 <option value="digital-archiving">Digital Production Archiving</option>
                 <option value="other">Other / Custom Scope</option>
               </select>
-            </div>
+            </div> -->
+
+            <!-- RADIO BUTTONS -->
+            <fieldset class="choice-group">
+              <legend>Choose a Package</legend>
+
+              <label class="choice-option">
+                <input type="radio" name="package" value="script-research" checked="checked" />
+                <span>
+                  <strong>Script &amp; Historical Research</strong>
+                  <span class="choice-desc">Background facts for the director and cast.</span>
+                </span>
+              </label>
+
+              <label class="choice-option">
+                <input type="radio" name="package" value="rehearsal-packet" />
+                <span>
+                  <strong>Rehearsal Packet</strong>
+                  <span class="choice-desc">Printed or PDF guide for the rehearsal room.</span>
+                </span>
+              </label>
+
+              <label class="choice-option">
+                <input type="radio" name="package" value="show-archive" />
+                <span>
+                  <strong>Show Archive</strong>
+                  <span class="choice-desc">Organizing your playbills, photos, and scripts.</span>
+                </span>
+              </label>
+
+              <label class="choice-option">
+                <input type="radio" name="package" value="custom-package" />
+                <span>
+                  <strong>Custom Package</strong>
+                  <span class="choice-desc">A mix of research and archiving services.</span>
+                </span>
+              </label>
+            </fieldset>
+
+            <!-- CHECKBOXES -->
+            <fieldset class="choice-group">
+              <legend>Add Extras (Optional)</legend>
+
+              <label class="choice-option">
+                <input type="checkbox" name="extras[]" value="lobby-displays" />
+                <span>
+                  <strong>Lobby display boards</strong>
+                  <span class="choice-desc">For audience members to read before the show.</span>
+                </span>
+              </label>
+
+              <label class="choice-option">
+                <input type="checkbox" name="extras[]" value="rehearsal-visit" />
+                <span>
+                  <strong>Rehearsal visit</strong>
+                  <span class="choice-desc">In-person or Zoom Q&amp;A with the cast.</span>
+                </span>
+              </label>
+
+              <label class="choice-option">
+                <input type="checkbox" name="extras[]" value="program-notes" />
+                <span>
+                  <strong>Program notes</strong>
+                  <span class="choice-desc">Short write-up for the playbill.</span>
+                </span>
+              </label>
+
+              <label class="choice-option">
+                <input type="checkbox" name="extras[]" value="rush-turnaround" />
+                <span>
+                  <strong>Rush turnaround</strong>
+                  <span class="choice-desc">Needed in under 2 weeks.</span>
+                </span>
+              </label>
+            </fieldset>
 
             <div class="form-group">
-              <label for="contact-message">Project Details &amp; Target Dates</label>
-              <textarea id="contact-message" name="message" rows="5" required="required"></textarea>
+              <!--  <label for="contact-message">Project Details &amp; Target Dates</label>
+
+              <textarea
+                id="project-notes"
+                name="notes"
+                rows="4"
+                placeholder="Play title, target rehearsal dates, or anything else we should know..."></textarea>
+            </div> -->
+
+              <!-- <div class="form-field"> -->
+              <label for="project-notes">Project Details &amp; Target Dates</label>
+              <textarea id="project-notes" name="notes" rows="4" maxlength="1000" aria-describedby="notes-hint"></textarea>
+              <p id="notes-hint" class="field-hint">Include play title and target rehearsal dates (max 1,000 characters).</p>
             </div>
 
-            <button class="cta-button" type="submit">Send Inquiry</button>
+            <button class="cta-button" type="submit">Request Booking</button>
           </form>
         </section>
 
@@ -82,7 +167,7 @@
             <h2>Direct Contact</h2>
             <p>
               <strong>Email:</strong><br />
-              <a href="mailto:hello@fourthwallresearch.com">hello@fourthwallresearch.com</a>
+              <a href="mailto:sales@fourthwallresearch.com">sales@fourthwallresearch.com</a>
             </p>
             <p>
               <strong>Location:</strong><br />
