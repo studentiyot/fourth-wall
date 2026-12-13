@@ -1,4 +1,4 @@
-/* CIS-1310-NET01 • FINAL-PT-2 | styles.css v.05x | Leslie Berrie (berriel@dupage.edu) | CC0-1.0 */
+/* CIS-1310-NET01 • FINAL-PT-2 | styles.css v.06x | Leslie Berrie (berriel@dupage.edu) | CC0-1.0 */
 
 /* 1. Reset and Base Styles */
 *,
@@ -269,13 +269,46 @@ strong {
   border-bottom: 1px solid var(--linen-rule);
 }
 
+.links-overlay {
+  min-height: 680px;
+  padding: 3.5rem 2.5rem;
+  display: flex;
+  align-items: center;
+  background-color: var(--stage-ink);
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/joaquina-kalukango-photo.jpg");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--linen-rule);
+}
+
+.about-overlay {
+  min-height: 680px;
+  padding: 3.5rem 2.5rem;
+  display: flex;
+  align-items: center;
+  background-color: var(--stage-ink);
+  /* background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre.avif"); */
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre.avif");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--linen-rule);
+}
+
 .hero-overlay-content {
   max-width: 640px;
 }
 
 .hero-overlay h1,
-.hero-overlay p {
+.hero-overlay p,
+.links-overlay h1,
+.links-overlay p,
+.about-overlay h1,
+.about-overlay p {
   color: var(--archival-paper);
+}
+
+.about-content p {
+  color: var(--stage-ink);
 }
 
 .hero-overlay p {
@@ -316,6 +349,18 @@ strong {
   max-width: 800px;
   margin: 0 auto;
 }
+
+/* .links-overlay {
+  min-height: 680px;
+  padding: 3.5rem 2.5rem;
+  display: flex;
+  align-items: center;
+  background-color: var(--stage-ink);
+  background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/hero_theatre-2.avif");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--linen-rule);
+} */
 
 /* 9. Content Cards, Lists & Visuals */
 .content-card {
@@ -545,6 +590,51 @@ img.archive-img {
   text-decoration: underline;
 }
 
+.choice-group {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--curtain-oxblood);
+}
+
+.choice-group legend {
+  padding: 0 0.4rem;
+  font-weight: 700;
+}
+
+.choice-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  cursor: pointer;
+}
+
+/* .choice-option input {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+} */
+
+.choice-option input {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: #722634;
+}
+
+.field-hint {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #52555a;
+}
+
+.choice-desc {
+  display: block;
+  font-size: 0.875rem;
+}
+
 /* 12. Footer */
 .site-footer {
   min-height: 80px;
@@ -622,6 +712,13 @@ img.archive-img {
 
   h1 {
     font-size: 2rem;
+  }
+
+  .links-overlay {
+    /* background-image: linear-gradient(rgba(20, 16, 14, 0.82), rgba(20, 16, 14, 0.92)), url("../images/joaquina-kalukango-photo.jpg");
+    background-position: right top; */
+    background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/Michael-Bennett.jpeg");
+    /* background-image: linear-gradient(to right, rgba(29, 30, 32, 0.88), rgba(29, 30, 32, 0.45)), url("../images/joaquina-kalukango-photo.jpg"); */
   }
 
   /* .sidebar-visual {
