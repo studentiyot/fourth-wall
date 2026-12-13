@@ -164,6 +164,11 @@ a:focus-visible {
   color: var(--archival-slate);
 }
 
+a.current {
+  cursor: default;
+  pointer-events: none;
+}
+
 .archival-label {
   font-family: var(--font-mono);
   font-size: 0.75rem;
