@@ -540,7 +540,7 @@ img.archive-img {
 
 .service-description {
   font-size: 0.95rem;
-  color: #6b7280;
+  color: var(--archival-slate);
   max-width: 28ch;
   margin-bottom: 1.25rem;
 }
